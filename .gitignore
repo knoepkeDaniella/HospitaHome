@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+.vscode/
+backups/
+publish-hospitahome/
+hospitahome-public_html.zip
+.DS_Store
+Thumbs.db

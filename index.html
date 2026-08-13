@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="HospitaHome: locação e venda de equipamentos hospitalares em Ponta Grossa e região." />
+  <title>HospitaHome | Cuidado em casa</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="dist/output.css?v=20260812-cards1" />
+</head>
+
+<body class="bg-[#06241f] font-sans text-white/72 antialiased">
+  <header data-header class="sticky top-0 z-50 border-b border-emerald-300/15 bg-[#041c18]/92 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
+      <a class="brand-logo" href="index.html" aria-label="HospitaHome"><img
+          src="assets/logo-hospitahome-final-noframe.png?v=6" alt="HospitaHome Hospitalar" /></a>
+      <button
+        class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-full border border-emerald-300/20 bg-white/10 text-white md:hidden"
+        type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+        <span class="block h-0.5 w-5 bg-current"></span><span class="block h-0.5 w-5 bg-current"></span><span
+          class="block h-0.5 w-5 bg-current"></span>
+      </button>
+      <nav
+        class="absolute left-5 right-5 top-[74px] hidden rounded-[1.5rem] border border-emerald-300/15 bg-[#082c26] p-2 text-sm font-semibold text-white shadow-card md:static md:flex md:items-center md:gap-1 md:rounded-full md:bg-white/10 md:p-1 md:shadow-none"
+        data-nav>
+        <a class="block rounded-full px-4 py-3 text-white/82 transition hover:bg-[#0a7d63] hover:text-white md:py-2"
+          href="index.html">Home</a><a
+          class="block rounded-full px-4 py-3 text-white/82 transition hover:bg-[#0a7d63] hover:text-white md:py-2"
+          href="catalogo.html">Catálogo</a><a
+          class="block rounded-full px-4 py-3 text-white/82 transition hover:bg-[#0a7d63] hover:text-white md:py-2"
+          href="index.html#contato">Contato</a><a
+          class="mt-1 inline-flex w-full items-center justify-center gap-2 rounded-full bg-emerald-300 px-5 py-3 text-center font-bold text-[#06241f] transition hover:bg-[#86efac] md:mt-0 md:w-auto md:py-2"
+          href="https://wa.me/5542998066266" target="_blank" rel="noreferrer"><svg class="h-4 w-4" viewBox="0 0 24 24"
+            aria-hidden="true" fill="currentColor">
+            <path
+              d="M12.04 2a9.86 9.86 0 0 0-8.45 14.95L2.2 22l5.2-1.36A9.85 9.85 0 1 0 12.04 2Zm0 1.8a8.05 8.05 0 0 1 6.86 12.25 8.06 8.06 0 0 1-10.86 2.87l-.36-.21-3.09.81.83-3.01-.24-.38A8.06 8.06 0 0 1 12.04 3.8Zm-3.1 3.82c-.18 0-.46.07-.7.34-.24.26-.92.9-.92 2.2s.94 2.55 1.07 2.73c.13.18 1.82 2.92 4.5 3.98 2.23.88 2.68.7 3.16.66.48-.04 1.56-.64 1.78-1.25.22-.62.22-1.15.15-1.26-.07-.12-.24-.18-.52-.32-.27-.13-1.56-.77-1.8-.86-.24-.09-.42-.13-.6.14-.17.26-.68.86-.83 1.03-.15.18-.31.2-.58.07-.27-.13-1.13-.42-2.15-1.33-.8-.71-1.34-1.6-1.5-1.87-.15-.26-.02-.41.12-.54.12-.12.27-.31.4-.46.14-.15.18-.26.27-.44.09-.18.04-.33-.02-.46-.07-.13-.6-1.43-.82-1.96-.22-.53-.44-.46-.6-.47h-.49Z" />
+          </svg>WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-[#06241f] px-5 py-16 text-white lg:py-24">
+      <div
+        class="absolute inset-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,.16)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.16)_1px,transparent_1px)] [background-size:54px_54px]">
+      </div>
+      <div class="relative mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.92fr_1.08fr] lg:items-center">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-200">
+            HospitaHome hospitalar
+          </p>
+          <h1 class="mt-5 max-w-3xl text-4xl font-semibold leading-tight md:text-6xl">
+            Equipamentos hospitalares para transformar a recuperação em casa.
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-white/72">
+            Venda e locação de camas hospitalares, cadeiras, andadores,
+            suporte de soro e poltrona premium, com orientação para escolher
+            conforme rotina, espaço, peso suportado e período de uso.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-emerald-300 px-6 py-3 font-semibold text-[#06241f] sm:w-auto"
+              href="catalogo.html">Ver catálogo</a><a
+              class="inline-flex min-h-12 w-full items-center justify-center rounded-full border border-white/25 px-6 py-3 font-semibold text-white sm:w-auto"
+              href="#contato">Solicitar orçamento</a>
+          </div>
+        </div>
+
+        <div class="rounded-[2.5rem] bg-white/10 p-5 text-white shadow-soft" data-home-helper>
+          <div class="grid gap-5 lg:grid-cols-[.9fr_1.1fr]">
+            <div class="rounded-[2rem] bg-white/10 p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-300">
+                Assistente visual
+              </p>
+              <h2 class="mt-3 text-3xl font-semibold leading-tight">
+                Qual cuidado precisa resolver?
+              </h2>
+              <p class="mt-3 leading-7 text-white/62">
+                Clique em uma necessidade e veja a indicação inicial.
+              </p>
+              <div class="mt-6 grid gap-2" data-home-helper-options>
+                <button class="rounded-2xl bg-[#06241f] px-4 py-3 text-left font-semibold text-white" type="button"
+                  data-home-choice="repouso">
+                  Recuperação e repouso
+                </button>
+                <button
+                  class="rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-left font-semibold text-white"
+                  type="button" data-home-choice="mobilidade">
+                  Mobilidade reduzida
+                </button>
+                <button
+                  class="rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-left font-semibold text-white"
+                  type="button" data-home-choice="banho">
+                  Banho seguro
+                </button>
+                <button
+                  class="rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-left font-semibold text-white"
+                  type="button" data-home-choice="conforto">
+                  Conforto pós-operatório
+                </button>
+              </div>
+            </div>
+            <div class="rounded-[2rem] border border-white/10 bg-[#0b332d] p-5 text-white">
+              <img class="h-96 w-full object-contain transition"
+                src="assets/products-display-ai/cama-hospitalar-motorizada-5-movimentos-articulada.png"
+                alt="Produto indicado" data-home-choice-image />
+              <span
+                class="mt-4 inline-flex rounded-full bg-[#b7f7d0] px-3 py-1 text-xs font-semibold uppercase text-[#06241f]"
+                data-home-choice-tag>Repouso</span>
+              <h3 class="mt-3 text-2xl font-semibold text-white" data-home-choice-title>
+                Cama hospitalar manual ou motorizada
+              </h3>
+              <p class="mt-2 leading-7 text-white/70" data-home-choice-text>
+                Indicada para recuperação em casa, pós-operatório,
+                posicionamento e cuidado diário com mais segurança.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-carousel-section border-y border-white/10 bg-[#082c26] px-5 py-12">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-5 flex items-center justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-300">
+              Benefícios HospitaHome
+            </p>
+            <h2 class="mt-2 text-2xl font-semibold text-white md:text-3xl">
+              Condições que facilitam o cuidado.
+            </h2>
+          </div>
+          <div class="benefits-carousel-controls" aria-label="Navegar benefícios">
+            <button type="button" aria-label="Benefício anterior" data-benefit-prev>
+              &lt;
+            </button>
+            <button type="button" aria-label="Próximo benefício" data-benefit-next>
+              &gt;
+            </button>
+          </div>
+        </div>
+        <div class="benefits-carousel-track" data-benefits-carousel data-auto-loop-ready="true">
+          <article class="benefit-card">
+            <span>Camas</span><strong>Instalação grátis</strong>
+            <p>Com colchão D33 e capa hospitalar.</p>
+          </article>
+          <article class="benefit-card">
+            <span>Logística</span><strong>Entrega programada</strong>
+            <p>No perímetro urbano atendido.</p>
+          </article>
+          <article class="benefit-card">
+            <span>Condições</span><strong>Pacotes mensais</strong>
+            <p>Planos com desconto sob consulta.</p>
+          </article>
+          <article class="benefit-card">
+            <span>Atendimento</span><strong>Orientação humana</strong>
+            <p>Produto certo para cada necessidade.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Camas</span><strong>Instalação grátis</strong>
+            <p>Com colchão D33 e capa hospitalar.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Logística</span><strong>Entrega programada</strong>
+            <p>No perímetro urbano atendido.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Condições</span><strong>Pacotes mensais</strong>
+            <p>Planos com desconto sob consulta.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Atendimento</span><strong>Orientação humana</strong>
+            <p>Produto certo para cada necessidade.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Camas</span><strong>Instalação grátis</strong>
+            <p>Com colchão D33 e capa hospitalar.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Logística</span><strong>Entrega programada</strong>
+            <p>No perímetro urbano atendido.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Condições</span><strong>Pacotes mensais</strong>
+            <p>Planos com desconto sob consulta.</p>
+          </article>
+          <article class="benefit-card" aria-hidden="true">
+            <span>Atendimento</span><strong>Orientação humana</strong>
+            <p>Produto certo para cada necessidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/10 bg-[#06241f] px-5 py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.85fr_1.15fr] lg:items-start">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-300">
+            Atendimento HospitaHome
+          </p>
+          <h2 class="mt-4 text-4xl font-semibold leading-tight text-white md:text-5xl">
+            Mais do que entregar um produto: orientar a escolha certa.
+          </h2>
+          <p class="mt-5 text-lg leading-8 text-white/90">
+            A HospitaHome atende famílias, pacientes e cuidadores em momentos
+            delicados, com foco em conforto, praticidade e segurança no
+            cuidado domiciliar.
+          </p>
+        </div>
+        <div class="support-highlights" aria-label="Diferenciais HospitaHome">
+          <article class="support-highlight-card is-featured">
+            <span class="support-highlight-index">01</span>
+            <div>
+              <small>Seleção</small>
+              <h3>Produtos nacionais e importados</h3>
+              <p>
+                Equipamentos escolhidos para repouso, mobilidade, banho seguro
+                e conforto pós-operatório.
+              </p>
+            </div>
+          </article>
+          <article class="support-highlight-card">
+            <span class="support-highlight-index">02</span>
+            <div>
+              <small>Agilidade</small>
+              <h3>Orçamento pelo WhatsApp</h3>
+              <p>
+                Atendimento direto para confirmar disponibilidade, período de
+                uso e modalidade de venda ou locação.
+              </p>
+            </div>
+          </article>
+          <article class="support-highlight-card">
+            <span class="support-highlight-index">03</span>
+            <div>
+              <small>Benefícios</small>
+              <h3>Condições especiais para camas</h3>
+              <p>
+                Instalação, colchão D33, capa hospitalar, entrega grátis
+                conforme condições.
+              </p>
+            </div>
+          </article>
+          <article class="support-highlight-card">
+            <span class="support-highlight-index">04</span>
+            <div>
+              <small>Região</small>
+              <h3>Ponta Grossa e Curitiba</h3>
+              <p>
+                Atendimento local com orientação sobre acesso, escadas,
+                entrega e logística.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="franchise-section border-y border-emerald-300/10 bg-[#041c18] px-5 py-16 text-white">
+      <div class="mx-auto max-w-7xl">
+        <div class="franchise-panel">
+          <div class="franchise-copy">
+            <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-300">
+              Franquias HospitaHome
+            </p>
+            <h2 class="mt-4 text-4xl font-semibold leading-tight md:text-5xl">
+              Presença local em Ponta Grossa e Curitiba.
+            </h2>
+            <p class="mt-5 max-w-2xl leading-8 text-white/70">
+              A HospitaHome cresce com unidades próximas do cliente, atendimento humano e logística preparada para cuidado domiciliar, com operação focada apenas em entrega.
+            </p>
+
+            <a class="franchise-cta" href="https://wa.me/5542998066266?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20ser%20franqueado%20da%20HospitaHome." target="_blank" rel="noreferrer">
+              Seja franqueado
+            </a>
+          </div>
+          <div class="franchise-cities" aria-label="Unidades HospitaHome">
+            <article>
+              <span>01</span>
+              <strong>Ponta Grossa</strong>
+              <p>Atendimento principal com orientação para locação, venda e entrega de equipamentos hospitalares.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <strong>Curitiba</strong>
+              <p>Unidade para ampliar o suporte regional com entrega programada, sem opção de retirada no local.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="border-y border-white/10 bg-[#082c26] px-5 py-20 text-white">
+      <div class="mx-auto max-w-7xl">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-200">
+            Como funciona
+          </p>
+          <h2 class="mt-4 text-4xl font-semibold leading-tight md:text-5xl">
+            Um processo simples para resolver rápido.
+          </h2>
+        </div>
+        <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <div class="process-card rounded-[1.5rem] bg-white/10 p-6">
+            <span class="text-sm text-emerald-200">01</span>
+            <h3 class="mt-6 text-2xl font-semibold">
+              Explique a necessidade
+            </h3>
+            <p class="mt-3 leading-7 text-white/64">
+              Conte o produto desejado, cidade, prazo de uso, peso aproximado
+              e condição de acesso.
+            </p>
+          </div>
+          <div class="process-card rounded-[1.5rem] bg-white/10 p-6">
+            <span class="text-sm text-emerald-200">02</span>
+            <h3 class="mt-6 text-2xl font-semibold">Receba orientação</h3>
+            <p class="mt-3 leading-7 text-white/64">
+              A equipe indica a melhor opção para repouso, mobilidade, banho
+              seguro ou conforto.
+            </p>
+          </div>
+          <div class="process-card rounded-[1.5rem] bg-white/10 p-6">
+            <span class="text-sm text-emerald-200">03</span>
+            <h3 class="mt-6 text-2xl font-semibold">Combine a entrega</h3>
+            <p class="mt-3 leading-7 text-white/64">
+              Após confirmar disponibilidade, são alinhados período,
+              instalação e entrega conforme condições.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="border-y border-white/10 bg-[#06241f] px-5 py-20 text-white">
+      <div class="mx-auto max-w-7xl" data-service-flow>
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-300">
+              Simples, rápido e fácil
+            </p>
+            <h2 class="mt-4 max-w-3xl text-4xl font-semibold leading-tight md:text-5xl">
+              Você agenda, a HospitaHome entrega e o cuidado continua em casa.
+            </h2>
+          </div>
+          <a class="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald-300 px-6 py-3 font-semibold text-[#06241f] transition hover:bg-[#86efac]"
+            href="#contato">Agendar pelo WhatsApp</a>
+        </div>
+
+        <div class="mt-10 overflow-hidden rounded-[2.75rem] border border-white/10 bg-[#082c26] shadow-card">
+          <div class="grid gap-0 lg:grid-cols-[1.1fr_.9fr]">
+            <div class="relative overflow-hidden border-b border-white/10 p-6 md:p-8 lg:border-b-0 lg:border-r">
+              <div
+                class="absolute inset-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,.12)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.12)_1px,transparent_1px)] [background-size:42px_42px]">
+              </div>
+              <div class="relative">
+                <div class="grid gap-3 md:grid-cols-3">
+                  <button
+                    class="group rounded-[1.5rem] border border-emerald-300 bg-[#06241f] p-5 text-left text-white shadow-card ring-4 ring-emerald-300"
+                    type="button" data-flow-step="agendou">
+                    <span
+                      class="inline-flex rounded-full bg-emerald-300 px-3 py-1 text-xs font-black uppercase text-[#06241f]">Agendou</span>
+                    <span
+                      class="mt-5 grid h-20 w-20 place-items-center rounded-2xl bg-white/10 text-emerald-200 transition group-hover:bg-emerald-300 group-hover:text-[#06241f]">
+                      <svg class="h-10 w-10" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M4 6h16" />
+                        <path d="M8 4v4" />
+                        <path d="M16 4v4" />
+                        <rect x="4" y="6" width="16" height="14" rx="2" />
+                        <path d="m9 14 2 2 4-5" />
+                      </svg>
+                    </span>
+                    <strong class="mt-5 block text-xl">Simples</strong>
+                    <small class="mt-1 block text-white/64">Pedido direto no WhatsApp</small>
+                  </button>
+                  <button
+                    class="group rounded-[1.5rem] border border-white/10 bg-white/10 p-5 text-left text-white shadow-card"
+                    type="button" data-flow-step="recebeu">
+                    <span
+                      class="inline-flex rounded-full bg-[#b7f7d0] px-3 py-1 text-xs font-black uppercase text-[#06241f]">Recebeu</span>
+                    <span
+                      class="mt-5 grid h-20 w-20 place-items-center rounded-2xl bg-white/10 text-emerald-200 transition group-hover:bg-emerald-300 group-hover:text-[#06241f]">
+                      <svg class="h-10 w-10" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M3 7h11v10H3z" />
+                        <path d="M14 10h3l3 3v4h-6z" />
+                        <path d="M6.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z" />
+                        <path d="M17.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z" />
+                      </svg>
+                    </span>
+                    <strong class="mt-5 block text-xl">Rápido</strong>
+                    <small class="mt-1 block text-white/64">Entrega e montagem pela equipe</small>
+                  </button>
+                  <button
+                    class="group rounded-[1.5rem] border border-white/10 bg-white/10 p-5 text-left text-white shadow-card"
+                    type="button" data-flow-step="resolveu">
+                    <span
+                      class="inline-flex rounded-full bg-[#86efac] px-3 py-1 text-xs font-black uppercase text-[#06241f]">Resolveu</span>
+                    <span
+                      class="mt-5 grid h-20 w-20 place-items-center rounded-2xl bg-white/10 text-emerald-200 transition group-hover:bg-emerald-300 group-hover:text-[#06241f]">
+                      <svg class="h-10 w-10" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M8 12 4 16l4 4" />
+                        <path d="m16 12 4 4-4 4" />
+                        <path d="M4 16h16" />
+                        <path d="M8 8a4 4 0 0 1 8 0" />
+                      </svg>
+                    </span>
+                    <strong class="mt-5 block text-xl">Fácil</strong>
+                    <small class="mt-1 block text-white/64">Entrega combinada pelo WhatsApp</small>
+                  </button>
+                </div>
+
+                <div class="mt-8 grid overflow-hidden rounded-[1.5rem] border border-white/10 md:grid-cols-3"
+                  aria-hidden="true">
+                  <div
+                    class="bg-emerald-300 px-5 py-4 text-center text-lg font-black uppercase tracking-[0.18em] text-[#06241f]">
+                    Simples
+                  </div>
+                  <div
+                    class="bg-[#0a7d63] px-5 py-4 text-center text-lg font-black uppercase tracking-[0.18em] text-white">
+                    Rápido
+                  </div>
+                  <div
+                    class="bg-[#073d34] px-5 py-4 text-center text-lg font-black uppercase tracking-[0.18em] text-white">
+                    Fácil
+                  </div>
+                </div>
+
+                <div class="mt-8 grid gap-3 sm:grid-cols-2">
+                  <div class="flex gap-3 rounded-[1.5rem] border border-white/10 bg-white/10 p-4">
+                    <span class="text-3xl font-black text-emerald-300">&check;</span>
+                    <strong class="text-lg text-white">Equipe própria especializada.</strong>
+                  </div>
+                  <div class="flex gap-3 rounded-[1.5rem] border border-white/10 bg-white/10 p-4">
+                    <span class="text-3xl font-black text-emerald-300">&check;</span>
+                    <strong class="text-lg text-white">Entrega e montagem sem custo.</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-[#0b332d] p-6 md:p-8">
+              <span
+                class="inline-flex rounded-full bg-emerald-300 px-3 py-1 text-xs font-black uppercase text-[#06241f]"
+                data-flow-badge>Agendou</span>
+              <h3 class="mt-5 text-3xl font-semibold leading-tight text-white" data-flow-title>
+                Envie sua necessidade pelo WhatsApp.
+              </h3>
+              <p class="mt-4 leading-8 text-white/70" data-flow-text>
+                Conte qual equipamento precisa, cidade, período de uso, peso
+                aproximado e se há escadas ou dificuldade de acesso.
+              </p>
+              <div class="mt-6 rounded-[1.5rem] border border-emerald-300/20 bg-emerald-300/10 p-5">
+                <p class="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-200">
+                  O que acontece nessa etapa
+                </p>
+                <p class="mt-3 text-xl font-semibold text-white" data-flow-note>
+                  O atendimento confirma a melhor opção para venda ou locação.
+                </p>
+              </div>
+              <div class="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
+                <span class="info-chip rounded-full bg-white/10 px-4 py-2 text-white">Orientação clara</span>
+                <span class="info-chip rounded-full bg-white/10 px-4 py-2 text-white">Sem complicação</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="mt-4 text-xs text-white/50">
+          Benefícios sujeitos a disponibilidade, acesso e perímetro urbano.
+        </p>
+      </div>
+    </section>
+    <section class="border-y border-white/10 bg-[#082c26] px-5 py-20">
+      <div class="mx-auto max-w-7xl" data-showcase-panel>
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-300">
+              Catálogo visual
+            </p>
+            <h2 class="mt-4 max-w-3xl text-4xl font-semibold leading-tight text-white md:text-5xl">
+              Veja o produto mudar conforme a necessidade.
+            </h2>
+            <p class="mt-4 max-w-2xl leading-7">
+              Clique em uma categoria para visualizar o produto, uso indicado
+              e principais especificações antes de abrir o catálogo completo.
+            </p>
+          </div>
+          <a class="inline-flex rounded-full bg-[#06241f] px-6 py-3 font-semibold text-white" href="catalogo.html">Abrir
+            catálogo</a>
+        </div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-[1fr_.72fr] lg:items-stretch">
+          <div class="overflow-hidden rounded-[2.5rem] bg-white/10 shadow-card">
+            <div class="grid gap-6 p-6 lg:grid-cols-[1fr_.9fr]">
+              <div
+                class="flex items-center justify-center overflow-hidden rounded-[2.5rem] border-[10px] border-[#0b332d] bg-[#f8fcfa] p-4 shadow-soft">
+                <img class="h-[430px] w-[96%] rounded-[2rem] bg-[#f8fcfa] object-contain p-0 transition"
+                  src="assets/products-display-ai/cama-hospitalar-manual-2-movimentos-com-colchao.png"
+                  alt="Produto em destaque" data-showcase-image />
+              </div>
+              <div class="flex flex-col justify-center p-8 lg:pl-4">
+                <span class="w-fit rounded-full bg-[#06241f] px-3 py-1 text-xs font-semibold uppercase text-white"
+                  data-showcase-tag>Repouso</span>
+                <h3 class="mt-5 text-4xl font-semibold leading-tight text-white" data-showcase-title>
+                  Camas hospitalares
+                </h3>
+                <p class="mt-4 leading-8" data-showcase-text>
+                  Modelos manuais e motorizados para recuperação em casa,
+                  posicionamento e cuidado diário.
+                </p>
+                <div class="mt-6 grid gap-2 text-sm font-semibold text-white" data-showcase-specs>
+                  <span class="rounded-full bg-emerald-200 px-4 py-2 text-[#06241f]">Manual 2 movimentos</span><span
+                    class="rounded-full bg-emerald-200 px-4 py-2 text-[#06241f]">Motorizada 5 movimentos</span><span
+                    class="rounded-full bg-emerald-200 px-4 py-2 text-[#06241f]">Instalação e colchão</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid gap-3">
+            <button
+              class="rounded-[1.5rem] border border-emerald-300 bg-[#06241f] p-5 text-left text-white shadow-card ring-4 ring-emerald-300"
+              type="button" data-showcase-choice="camas">
+              <span class="text-sm text-emerald-200">01</span><strong class="mt-4 block text-xl">Camas
+                hospitalares</strong><small class="mt-1 block text-white/64">Repouso e recuperação</small>
+            </button>
+            <button class="rounded-[1.5rem] border border-white/10 bg-white/10 p-5 text-left text-white shadow-card"
+              type="button" data-showcase-choice="cadeiras">
+              <span class="text-sm text-emerald-300">02</span><strong class="mt-4 block text-xl">Cadeiras de
+                rodas</strong><small class="mt-1 block text-white/62">Mobilidade e pós-operatório</small>
+            </button>
+            <button class="rounded-[1.5rem] border border-white/10 bg-white/10 p-5 text-left text-white shadow-card"
+              type="button" data-showcase-choice="banho">
+              <span class="text-sm text-emerald-300">03</span><strong class="mt-4 block text-xl">Banho
+                seguro</strong><small class="mt-1 block text-white/62">Higiene assistida</small>
+            </button>
+            <button class="rounded-[1.5rem] border border-white/10 bg-white/10 p-5 text-left text-white shadow-card"
+              type="button" data-showcase-choice="poltrona">
+              <span class="text-sm text-emerald-200">04</span><strong class="mt-4 block text-xl">Poltrona
+                premium</strong><small class="mt-1 block text-white/64">Conforto pós-operatório</small>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="px-5 py-20" id="contato">
+      <div
+        class="mx-auto grid max-w-7xl overflow-hidden rounded-[2.75rem] border border-white/10 bg-[#082c26] shadow-card lg:grid-cols-[.82fr_1fr]">
+        <div class="relative p-8 text-white md:p-12">
+          <div
+            class="absolute inset-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,.12)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.12)_1px,transparent_1px)] [background-size:42px_42px]">
+          </div>
+          <div class="relative">
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-emerald-200">
+              Atendimento orientado
+            </p>
+            <h2 class="mt-5 text-4xl font-semibold leading-tight md:text-6xl">
+              Receba uma orientação clara para venda ou locação.
+            </h2>
+            <p class="mt-5 max-w-xl leading-8 text-white/68">
+              Informe a necessidade do paciente, o local de uso e o período
+              desejado. A HospitaHome retorna pelo WhatsApp com uma indicação
+              adequada para recuperação, mobilidade ou conforto em casa.
+            </p>
+            <div class="mt-8 grid gap-3 text-sm font-semibold sm:grid-cols-2">
+              <span class="rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-white">Resposta direta pelo
+                WhatsApp</span>
+              <span class="rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-white">Indicação conforme
+                rotina e acesso</span>
+            </div>
+          </div>
+        </div>
+        <form class="grid gap-5 border-t border-white/10 bg-[#0b332d] p-8 text-white lg:border-l lg:border-t-0 md:p-12"
+          data-form>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="grid gap-2 text-sm font-semibold text-white/90">Nome completo
+              <input
+                class="rounded-2xl border border-white/10 bg-[#06241f] px-4 py-3.5 font-normal text-white outline-none transition placeholder:text-white/35 focus:border-emerald-300 focus:ring-4 focus:ring-emerald-300/15"
+                name="name" placeholder="Seu nome" required />
+            </label>
+            <label class="grid gap-2 text-sm font-semibold text-white/90">WhatsApp
+              <input
+                class="rounded-2xl border border-white/10 bg-[#06241f] px-4 py-3.5 font-normal text-white outline-none transition placeholder:text-white/35 focus:border-emerald-300 focus:ring-4 focus:ring-emerald-300/15"
+                name="phone" placeholder="(42) 99999-9999" required />
+            </label>
+          </div>
+          <div class="grid gap-2 text-sm font-semibold text-white/90">
+            <span>Produto de interesse</span>
+            <div class="relative" data-custom-select>
+              <input type="hidden" name="service" required data-select-input />
+              <button
+                class="flex min-h-[3.45rem] w-full items-center justify-between rounded-2xl border border-white/10 bg-[#06241f] px-4 py-3.5 text-left font-semibold text-white outline-none transition hover:border-emerald-300 focus:border-emerald-300 focus:ring-4 focus:ring-emerald-300/15"
+                type="button" data-select-button aria-haspopup="listbox" aria-expanded="false">
+                <span data-select-label>Selecione o equipamento</span>
+                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/5">
+                  <span class="block h-2.5 w-2.5 rotate-45 border-b-2 border-r-2 border-emerald-200"></span>
+                </span>
+              </button>
+              <div
+                class="absolute left-0 right-0 top-[calc(100%+.5rem)] z-40 hidden overflow-hidden rounded-[1.5rem] border border-emerald-300/20 bg-[#06241f] p-2 shadow-card"
+                data-select-menu role="listbox">
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Poltrona Manual Reclinável Premium">
+                  Poltrona Manual Reclinável Premium
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Cama Hospitalar Manual 2 Movimentos">
+                  Cama Hospitalar Manual 2 Movimentos
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Cama Hospitalar 5 Movimentos Motorizada">
+                  Cama Hospitalar 5 Movimentos Motorizada
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Cadeira de Rodas com Elevação de Pernas">
+                  Cadeira de Rodas com Elevação de Pernas
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Cadeira de Rodas diversos tamanhos">
+                  Cadeira de Rodas diversos tamanhos
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Cadeira de Banho">
+                  Cadeira de Banho
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Andador">
+                  Andador
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Suporte de Soro">
+                  Suporte de Soro
+                </div>
+                <div
+                  class="w-full rounded-2xl px-4 py-3 text-left text-sm font-semibold text-white/82 transition hover:bg-emerald-300 hover:text-[#06241f]"
+                  role="option" tabindex="0" data-select-option="Ainda preciso de orientação">
+                  Ainda preciso de orientação
+                </div>
+              </div>
+            </div>
+          </div>
+          <label class="grid gap-2 text-sm font-semibold text-white/90">Detalhes para orçamento
+            <textarea
+              class="rounded-2xl border border-white/10 bg-[#06241f] px-4 py-3.5 font-normal text-white outline-none transition placeholder:text-white/35 focus:border-emerald-300 focus:ring-4 focus:ring-emerald-300/15"
+              name="message" rows="4"
+              placeholder="Ex: locação por 30 dias, cidade, peso aproximado, escadas ou dificuldade de acesso"></textarea>
+          </label>
+          <button
+            class="inline-flex min-h-13 items-center justify-center rounded-full bg-emerald-300 px-6 py-3.5 font-semibold text-[#06241f] transition hover:bg-[#86efac]"
+            type="submit">
+            Enviar solicitação pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-emerald-300/10 bg-[#041c18] px-5 py-8 text-white">
+    <div class="mx-auto max-w-7xl">
+      <div class="rounded-[1.5rem] border border-white/10 bg-white/[0.04] p-5 shadow-card lg:p-6">
+        <div class="grid gap-6 lg:grid-cols-[1.05fr_.7fr_.85fr_1fr] lg:items-start">
+          <div>
+            <div class="inline-flex footer-logo-clean">
+              <img class="h-10 w-48 object-contain" src="assets/logo-hospitahome-final-noframe.png?v=6"
+                alt="HospitaHome Hospitalar" />
+            </div>
+            <div class="mt-4 grid gap-2 text-xs leading-5 text-white/70">
+              <div>
+                  <strong class="block text-white">Unidade Ponta Grossa</strong><span>Rua Lopes Trovão, 630 (Estoque) - Estrela</span><a class="block text-emerald-200 hover:text-white" href="https://wa.me/5542998066266" target="_blank" rel="noreferrer">+55 42 99806-6266</a>
+                </div>
+              <div>
+                <strong class="block text-white">Unidade Curitiba</strong><span>Rua Isaías Regis de Miranda, 1233 (Estoque) - Hauer</span><a class="block text-emerald-200 hover:text-white" href="https://wa.me/5541988612358" target="_blank" rel="noreferrer">+55 41 98861-2358</a>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-200">
+              Navegação
+            </h3>
+            <div class="mt-3 grid gap-2 text-sm text-white/76">
+              <a class="hover:text-white" href="index.html">Home</a><a class="hover:text-white"
+                href="catalogo.html">Catálogo</a><a class="hover:text-white" href="index.html#contato">Orçamento</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-200">
+              Produtos
+            </h3>
+            <div class="mt-3 grid gap-2 text-sm text-white/76">
+              <span>Camas hospitalares</span><span>Cadeiras de rodas</span><span>Cadeira de banho</span><span>Andador e
+                suporte</span><span>Poltrona premium</span>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-300">
+              Atendimento rápido
+            </p>
+            <h3 class="mt-2 text-lg font-semibold">Fale com a HospitaHome</h3>
+            <p class="mt-1 text-sm leading-6 text-white/65">
+              Envie produto, cidade e período de uso.
+            </p>
+            <div class="mt-4 grid gap-2 sm:grid-cols-3 lg:grid-cols-1">
+              <a class="inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-emerald-300 px-3 py-2 text-sm font-bold text-[#06241f] hover:bg-[#86efac]"
+                href="https://wa.me/5542998066266" target="_blank" rel="noreferrer"
+                aria-label="Abrir WhatsApp da HospitaHome">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                  <path
+                    d="M12.04 2a9.86 9.86 0 0 0-8.45 14.95L2.2 22l5.2-1.36A9.85 9.85 0 1 0 12.04 2Zm0 1.8a8.05 8.05 0 0 1 6.86 12.25 8.06 8.06 0 0 1-10.86 2.87l-.36-.21-3.09.81.83-3.01-.24-.38A8.06 8.06 0 0 1 12.04 3.8Zm-3.1 3.82c-.18 0-.46.07-.7.34-.24.26-.92.9-.92 2.2s.94 2.55 1.07 2.73c.13.18 1.82 2.92 4.5 3.98 2.23.88 2.68.7 3.16.66.48-.04 1.56-.64 1.78-1.25.22-.62.22-1.15.15-1.26-.07-.12-.24-.18-.52-.32-.27-.13-1.56-.77-1.8-.86-.24-.09-.42-.13-.6.14-.17.26-.68.86-.83 1.03-.15.18-.31.2-.58.07-.27-.13-1.13-.42-2.15-1.33-.8-.71-1.34-1.6-1.5-1.87-.15-.26-.02-.41.12-.54.12-.12.27-.31.4-.46.14-.15.18-.26.27-.44.09-.18.04-.33-.02-.46-.07-.13-.6-1.43-.82-1.96-.22-.53-.44-.46-.6-.47h-.49Z" />
+                </svg>
+                WhatsApp
+              </a>
+              <a class="inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2 text-sm font-semibold text-white hover:bg-[#0a7d63] hover:text-white"
+                href="https://www.instagram.com/hospitahome?igsh=OGJ2cXo1dDJ6bnk5" target="_blank" rel="noreferrer"
+                aria-label="Abrir Instagram da HospitaHome">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                Instagram
+              </a>
+              <a class="inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2 text-sm font-semibold text-white hover:bg-[#0a7d63] hover:text-white"
+                href="https://www.facebook.com/share/19azgY42XJ/?mibextid=wwXIfr" target="_blank" rel="noreferrer"
+                aria-label="Abrir Facebook da HospitaHome">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                  <path
+                    d="M14 8.2V6.9c0-.62.15-1.04 1.05-1.04H17V2.5A25.7 25.7 0 0 0 14.15 2c-2.82 0-4.75 1.72-4.75 4.88V8.2H6.2V12h3.2v10h3.92V12h3.07l.49-3.8H13.32Z" />
+                </svg>
+                Facebook
+              </a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="mt-5 flex flex-col gap-2 border-t border-white/10 pt-4 text-xs text-white/50 md:flex-row md:items-center md:justify-between">
+          <span>HospitaHome Hospitalar</span><span>Benefícios sujeitos a disponibilidade, acesso e perímetro
+            urbano.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js?v=20260812-cards1"></script>
+</body>
+
+</html>
